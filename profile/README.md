@@ -14,6 +14,15 @@ maintainers under coordinated disclosure.
 
 > More advisories are in coordinated disclosure and will be listed here as they are published.
 
+## Other public disclosures
+
+Credited in a project's public fix history (no standalone advisory page):
+
+- **DCMTK** (DICOM Toolkit) — heap buffer overflow in the dcmimgle pixel converter
+  (`DiInputPixelTemplate::convert`, CWE-787), reachable by rendering a crafted DICOM image.
+  Fixed November 2026; Copperfault is credited in the
+  [fix commit](https://github.com/DCMTK/dcmtk/commit/ecf8ac0abeec5e8814e2cfcb5c25e88b6ccfe681).
+
 A live list of every advisory in the GitHub Advisory Database that credits our account:
 **https://github.com/advisories?query=credit%3ACopperfault-Admin**
 (Repository advisories appear in that search once GitHub ingests them into the global
