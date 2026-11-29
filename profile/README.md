@@ -10,6 +10,8 @@ maintainers under coordinated disclosure.
 
 | Advisory | Project | Class | Severity | Fixed in | Credit |
 |---|---|---|---|---|---|
+| [GHSA-m2qc-4jx5-f895](https://github.com/go-gost/x/security/advisories/GHSA-m2qc-4jx5-f895) | GOST — [go-gost/x](https://github.com/go-gost/x) (Go) | Unauthenticated remote DoS — uncontrolled resource consumption (CWE-400/770) | High (7.5) | 0.33.1 | Copperfault LLC (Reporter) |
+| [GHSA-8mj7-m9q6-r23m](https://github.com/go-gost/gosocks5/security/advisories/GHSA-8mj7-m9q6-r23m) | GOST — [go-gost/gosocks5](https://github.com/go-gost/gosocks5) (Go) | Remote DoS — out-of-bounds write (CWE-125/787) | High (7.5) | 0.5.1 | Copperfault LLC (Reporter) |
 | [GHSA-98mg-3m7j-rp9j](https://github.com/hasenbanck/sevenz-rust2/security/advisories/GHSA-98mg-3m7j-rp9j) | [sevenz-rust2](https://github.com/hasenbanck/sevenz-rust2) (Rust) | Uncontrolled resource consumption (CWE-407) | Low | 0.26.0 | Copperfault-Admin (Reporter) |
 
 > More advisories are in coordinated disclosure and will be listed here as they are published.
@@ -22,11 +24,6 @@ Credited in a project's public fix history (no standalone advisory page):
   (`DiInputPixelTemplate::convert`, CWE-787), reachable by rendering a crafted DICOM image.
   Fixed November 2026; Copperfault is credited in the
   [fix commit](https://github.com/DCMTK/dcmtk/commit/ecf8ac0abeec5e8814e2cfcb5c25e88b6ccfe681).
-
-A live list of every advisory in the GitHub Advisory Database that credits our account:
-**https://github.com/advisories?query=credit%3ACopperfault-Admin**
-(Repository advisories appear in that search once GitHub ingests them into the global
-database, which can lag publication.)
 
 ## Contact
 
