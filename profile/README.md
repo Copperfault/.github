@@ -15,6 +15,7 @@ maintainers under coordinated disclosure.
 | [GHSA-98mg-3m7j-rp9j](https://github.com/hasenbanck/sevenz-rust2/security/advisories/GHSA-98mg-3m7j-rp9j) | [sevenz-rust2](https://github.com/hasenbanck/sevenz-rust2) (Rust) | Uncontrolled resource consumption (CWE-407) | Low | 0.26.0 | Copperfault-Admin (Reporter) |
 | [RUSTSEC-2026-0628](https://rustsec.org/advisories/RUSTSEC-2026-0628.html) | [calamine](https://github.com/tafia/calamine) (Rust) | DoS — panics and unbounded allocation from crafted .xls / .xlsb / .ods files | High (7.5) | 0.39.0 | Copperfault LLC (Reporter) |
 | [GHSA-9w8q-9fgj-7659](https://github.com/open-telemetry/opentelemetry-collector-contrib/security/advisories/GHSA-9w8q-9fgj-7659) | OpenTelemetry Collector Contrib — [open-telemetry/opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) (Go) | Unauthenticated remote DoS — integer overflow (CWE-190) | High (8.7) | 0.167.0 | Copperfault-Admin (Reporter) |
+| [GHSA-qj3f-x6rr-xg75](https://github.com/plgd-dev/go-coap/security/advisories/GHSA-qj3f-x6rr-xg75) | go-coap — [plgd-dev/go-coap](https://github.com/plgd-dev/go-coap) (Go) | Unauthenticated remote DoS — NULL pointer dereference (CWE-476) | High (7.5) | 3.9.1 | Copperfault-Admin (Reporter) |
 
 > More advisories are in coordinated disclosure and will be listed here as they are published.
 
